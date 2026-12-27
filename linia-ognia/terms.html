@@ -1,1 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#131711">
+<title>Условия использования — Линия огня</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--accent:#ff8569;--line:#434b3a}
+body{margin:0;background:#131711;color:#ecefe4;font:17px/1.65 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+main,header,footer{margin:auto;max-width:790px;padding-inline:clamp(18px,5vw,44px)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-block:26px;border-top:4px solid var(--accent);border-bottom:1px solid var(--line)}
+.brand{font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:21px}
+.brand b{color:var(--accent)}
+a{color:#c7e698;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav,footer,.date{font-size:14px;color:#c0c8b7}
+nav a,nav span{padding-block:9px}
+nav span{color:white;border-bottom:2px solid var(--accent)}
+h1,h2{line-height:1.16;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(1.65rem,5vw,2.7rem);margin:38px 0 12px;hyphens:auto}
+h2{font-size:clamp(1.25rem,3vw,1.48rem);margin:32px 0 10px}
+p{margin:0 0 14px}
+.lead{padding:18px 22px;background:#242c20;border-left:3px solid #c7e698;border-radius:0 10px 10px 0;margin:25px 0;color:#e5efda}
+ul{padding-left:22px}
+li{margin:8px 0}
+li::marker{color:var(--accent)}
+footer{margin-top:42px;border-top:1px solid var(--line);padding-block:24px 40px}
+@media print{body,.lead,nav span,a,footer,.date,.brand b{color:black;background:white}header,footer{display:none}h2{break-after:avoid}}
+
+html[lang=ru] [lang=en],html[lang=en] [lang=ru]{display:none}
+.switch{display:flex;gap:4px;padding:4px;background:#232c20;border-radius:12px}
+.switch a{font-size:15px;font-weight:700;display:grid;place-items:center;min-width:48px;min-height:44px;text-decoration:none}
+.switch a[aria-current]{background:#d1e5ab;color:#142010;border-radius:9px}
+header{padding-block:14px}
+header nav{width:100%;justify-content:flex-start;column-gap:20px;row-gap:0}
+header>div[lang]{width:100%}
+section{scroll-margin:18px}
+section:target{border-top:3px solid var(--accent)}
+section:target h2{margin-top:16px}
+.request{display:inline-block;background:#d1e5ab;color:#15200f;padding:12px 18px;font-weight:700;border-radius:9px;text-decoration:none;margin-bottom:12px}
+h3{margin:18px 0 8px;font-size:1.04em}
+@media print{footer,header,.request{display:none}}
+</style>
+<script>
+const lang = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "ru";
+document.documentElement.lang = lang;
+</script>
+</head>
+<body>
+<header id="top">
+  <div class="brand">Линия <b>огня</b></div>
+  <div class="switch" aria-label="Язык / Language"><a href="?lang=ru" hreflang="ru">RU</a><a href="?lang=en" hreflang="en">EN</a></div>
+<div lang="ru"><nav aria-label="Документы"><a href="privacy.html?lang=ru">Конфиденциальность</a><span aria-current="page">Условия</span><a href="privacy.html?lang=ru#delete-data">Удаление данных</a></nav></div>
+<div lang="en"><nav aria-label="Documents"><a href="privacy.html?lang=en">Privacy</a><span aria-current="page">Terms</span><a href="privacy.html?lang=en#delete-data">Delete data</a></nav></div></header>
+<main>
+<div lang="ru"><h1>Условия использования</h1><p class="date">Редакция от 27 декабря 2026 года</p><p class="lead">Эти условия относятся к игре «Линия огня» в браузере, на iPhone, iPad и Android. Они описывают правила игры, работу сетевых комнат и сохранений.</p></div>
+<div lang="en"><h1>Terms of Use</h1><p class="date">Revised December 27, 2026</p><p class="lead">These terms cover Line of Fire in a browser and on iPhone, iPad and Android. They explain game rules, network rooms and saved progress.</p></div>
+<section id="use">
+<div lang="ru"><h2>Использование игры</h2>
+<p>Разработчик игры — Ihar Pronka. Вы можете установить и использовать игру для личного досуга в соответствии с этими условиями и правилами площадки, на которой получили игру. Регистрация не требуется.</p>
+<p>Перед началом игры ознакомьтесь с условиями и <a href="privacy.html">политикой конфиденциальности</a>. Если по закону для использования игры вам нужно разрешение родителя или опекуна, получите его заранее. По вопросам об игре пишите на <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>.</p></div>
+<div lang="en"><h2>Using the game</h2>
+<p>Ihar Pronka develops Line of Fire (Линия огня). You may install and play the game for personal recreation under these terms and the rules of the platform where you obtained it. No registration is required.</p>
+<p>Read these terms and the <a href="privacy.html?lang=en">Privacy Policy</a> before playing. If applicable law requires permission from a parent or guardian, obtain it before playing. Questions are welcome at <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>.</p></div>
+</section>
+
+<section id="saves">
+<div lang="ru"><h2>Режимы и сохранения</h2>
+<p>В мобильных приложениях доступны одиночные бои и кампания без подключения к сети. Для загрузки веб-версии и участия в сетевом матче требуется доступ к соответствующему серверу. Стоимость передачи данных зависит от вашего тарифа.</p>
+<p>Прогресс, статистика и параметры управления хранятся локально. Новый одиночный бой или миссия могут заменить предыдущую контрольную точку. Если хотите вернуться к сохранённому бою, выберите «Продолжить».</p>
+<p>Очистка сохранений, удаление данных сайта или приложения могут привести к потере прогресса. Облачного восстановления через игровой аккаунт нет.</p></div>
+<div lang="en"><h2>Modes and saved games</h2>
+<p>The mobile apps support offline solo battles and campaigns. Loading the web game or joining a network match requires access to the relevant server. Your provider may charge for data use.</p>
+<p>Progress, statistics and control settings are stored locally. Starting another solo battle or mission may replace your checkpoint. Select “Continue” to resume a saved game.</p>
+<p>Clearing saves, deleting site data or removing the app may erase progress. There is no account-based cloud recovery.</p></div>
+</section>
+
+<section id="matches">
+<div lang="ru"><h2>Сетевые матчи</h2>
+<p>Для игры вдвоём создайте комнату и отправьте ссылку сопернику. Ссылка даёт возможность присоединиться к свободной комнате. Не публикуйте её, если не хотите, чтобы подключился посторонний игрок.</p>
+<p>Бой рассчитывается на устройстве создателя комнаты. В PvP открытие меню не останавливает матч. Выход участника, сворачивание приложения или потеря связи могут прервать игру. Возобновление прерванного сетевого боя не гарантируется.</p></div>
+<div lang="en"><h2>Online matches</h2>
+<p>Create a room and send the invitation link to your opponent. Anyone with the link may join an open room. Keep it private if you do not want strangers to join.</p>
+<p>The host device simulates the battle. Opening the menu does not pause PvP. Leaving, switching apps or losing connectivity may interrupt the match. Resuming an interrupted online match is not guaranteed.</p></div>
+</section>
+
+<section id="fair-play">
+<div lang="ru"><h2>Честная игра</h2>
+<ul>
+<li>Не применяйте программы, изменяющие результат сетевого матча или дающие нечестное преимущество.</li>
+<li>Не вмешивайтесь в чужие комнаты, не подменяйте команды других участников и не нарушайте работу сервера.</li>
+<li>Не используйте приглашения для спама, обмана или распространения чужих личных данных.</li>
+</ul></div>
+<div lang="en"><h2>Fair play</h2>
+<ul><li>Do not use software to manipulate online results or gain an unfair advantage.</li><li>Do not interfere with other rooms, impersonate players or disrupt the server.</li><li>Do not use invitations for spam, deception or distributing other people’s personal information.</li></ul></div>
+</section>
+
+<section id="rights">
+<div lang="ru"><h2>Права на материалы</h2>
+<p>Права на код, графику, тексты и другие материалы принадлежат соответствующим правообладателям. Использование игры не передаёт права собственности на эти материалы. Если отдельный компонент распространяется по собственной лицензии, для него действуют условия этой лицензии.</p>
+<p>Игровой опыт, модули и техника используются только в игре. Разработчик не обменивает их на деньги.</p></div>
+<div lang="en"><h2>Rights in game content</h2>
+<p>Code, graphics, text and other materials belong to their respective rights holders. Playing does not transfer ownership of these materials. Separate licences apply to components distributed under their own terms.</p><p>Experience, modules and vehicles are for in-game use only. The developer does not exchange them for money.</p></div>
+</section>
+
+<section id="availability">
+<div lang="ru"><h2>Доступность и обновления</h2>
+<p>Обновления могут менять характеристики техники, карты, миссии и совместимость сохранений. Если карта миссии изменилась, её может потребоваться начать заново. Для сетевой игры рекомендуется использовать одинаковые версии клиента.</p>
+<p>Работа игры зависит от устройства, браузера и доступности сетевых сервисов. Разработчик не гарантирует бесперебойность каждого матча. Эти условия не ограничивают права пользователя или ответственность разработчика, которые нельзя ограничить по применимому законодательству.</p></div>
+<div lang="en"><h2>Availability and updates</h2>
+<p>Updates may change vehicle specifications, maps, missions and save compatibility. You may need to restart a mission after a map change. We recommend using matching client versions for online play.</p><p>Performance depends on the device, browser and network services. The developer cannot guarantee that every match will run without interruption. These terms do not limit any rights or liabilities that cannot be limited under applicable law.</p></div>
+</section>
+
+<section id="contact">
+<div lang="ru"><h2>Изменения и связь</h2>
+<p>Актуальная версия условий размещается на этой странице с датой редакции. Для связи с разработчиком используйте <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>. При сообщении о неполадке укажите платформу и опишите, что произошло. Не пересылайте секретные данные и активные приглашения.</p></div>
+<div lang="en"><h2>Changes and contact</h2>
+<p>The current terms and revision date appear on this page. Contact <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a> for support. When reporting an issue, describe what happened and include your platform. Never share sensitive details or active invitation links.</p></div>
+</section>
+</main>
+<footer><span>Линия огня · Ihar Pronka</span><a href="#top"><span lang="ru">Наверх ↑</span><span lang="en">Back to top ↑</span></a></footer>
+<script>
+document.title = document.querySelector('main [lang="'+lang+'"] h1').textContent + (lang === "ru" ? " — Линия огня" : " — Line of Fire");
+function syncLanguageLinks() {
+  for (const link of document.querySelectorAll(".switch a")) {
+    link.hash = location.hash;
+    if (link.hreflang === lang) link.setAttribute("aria-current","true");
+    else link.removeAttribute("aria-current");
+  }
+}
+syncLanguageLinks();
+window.addEventListener("hashchange",syncLanguageLinks);
+</script>
+</body>
+</html>
 
