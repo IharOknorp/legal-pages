@@ -61,8 +61,8 @@ document.documentElement.lang = lang;
 <div lang="ru"><nav aria-label="Документы"><span aria-current="page">Конфиденциальность</span><a href="terms.html?lang=ru">Условия</a><a href="#delete-data">Удаление данных</a></nav></div>
 <div lang="en"><nav aria-label="Documents"><span aria-current="page">Privacy</span><a href="terms.html?lang=en">Terms</a><a href="#delete-data">Delete data</a></nav></div></header>
 <main>
-<div lang="ru"><h1>Политика конфиденциальности</h1><p class="date">Редакция от 27 декабря 2026 года</p><p class="lead">В «Линии огня» можно играть без регистрации. Прогресс хранится на устройстве. В сетевом бою игра обменивается данными с соперником через сервер.</p></div>
-<div lang="en"><h1>Privacy Policy</h1><p class="date">Revised December 27, 2026</p><p class="lead">Line of Fire requires no registration. Your progress stays on your device. In online play the game exchanges match data with your opponent through a server.</p></div>
+<div lang="ru"><h1>Политика конфиденциальности</h1><p class="date">Редакция от 27 декабря 2026 года</p><p class="lead">В «Линии огня» можно играть без регистрации. Прогресс хранится на устройстве. В PvP сервер помогает игрокам установить связь. Данные боя передаются напрямую между устройствами или через сервер в зависимости от версии игры.</p></div>
+<div lang="en"><h1>Privacy Policy</h1><p class="date">Revised December 27, 2026</p><p class="lead">Line of Fire requires no registration. Your progress stays on your device. In PvP, a server helps players connect. Depending on the version, match data travels directly between devices or through a server.</p></div>
 <section id="controller">
 <div lang="ru"><h2>Кто отвечает за данные</h2>
 <p>Разработчик и оператор данных игры «Линия огня» — Ihar Pronka. По вопросам конфиденциальности пишите на <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>. Политика относится к веб-версии и приложениям для iOS, iPadOS и Android.</p></div>
@@ -90,23 +90,23 @@ document.documentElement.lang = lang;
 <section id="pvp">
 <div lang="ru"><h2>Как работает PvP</h2>
 <p>При создании комнаты или открытии действующего приглашения клиент подключается к игровому серверу. Сервер использует код комнаты, идентификаторы сеансов и отметки последней активности, чтобы связать двух участников.</p>
-<p>Устройство создателя комнаты рассчитывает бой и отправляет состояние карты, позиции техники, боезапас, события, счёт и результат. Устройство гостя отправляет команды движения, наведения, стрельбы, выбора техники, улучшений и расходников. Сервер передаёт игровые данные второму участнику. Эти сведения нужны для синхронизации матча.</p>
-<p>Ссылка-приглашение содержит код комнаты и может содержать карту. По кнопке копирования игра записывает ссылку в буфер обмена. Передавайте её только предполагаемому сопернику. Открытие ссылки может сразу подключить получателя к комнате.</p></div>
+<p>Устройство создателя комнаты рассчитывает бой и отправляет состояние карты, позиции техники, боезапас, события, счёт и результат. Устройство гостя отправляет команды движения, наведения, стрельбы, выбора техники, улучшений и расходников. В версии WebRTC игровые данные идут между устройствами. Для установки связи сервер комнат получает параметры соединения, включая возможные сетевые адреса. Соперник и STUN-сервер Cloudflare могут видеть ваш IP-адрес. В версии WebSocket данные боя пересылает сервер. Эти сведения нужны для синхронизации матча.</p>
+<p>Ссылка-приглашение содержит код комнаты и может содержать карту. По кнопке «Вставить» игра запрашивает текст из буфера обмена для ввода приглашения. По кнопке копирования игра записывает ссылку в буфер обмена. Передавайте её только предполагаемому сопернику. Открытие ссылки может сразу подключить получателя к комнате.</p></div>
 <div lang="en"><h2>How PvP works</h2>
 <p>Creating a room or opening a valid invitation connects your client to the game server. The server uses a room code, session identifiers and last activity times to connect two players.</p>
-<p>The host device simulates the match and sends map state, vehicle positions, ammunition, events, scores and results. The guest sends movement, aiming, firing, vehicle selection, upgrade and consumable commands. The server relays game data to the other player to keep the battle in sync.</p>
-<p>An invitation link contains the room code and may include the selected map. Tapping Copy writes the link to your clipboard. Share it only with your intended opponent. Opening the link may join the room immediately.</p></div>
+<p>The host device simulates the match and sends map state, vehicle positions, ammunition, events, scores and results. The guest sends movement, aiming, firing, vehicle selection, upgrade and consumable commands. The WebRTC version exchanges gameplay data between devices. The room server receives connection details, which may include network addresses. Your opponent and the Cloudflare STUN server may see your IP address. In the WebSocket version a server relays gameplay data.</p>
+<p>An invitation link contains the room code and may include the selected map. Tapping Paste requests clipboard text to fill the invitation field. Tapping Copy writes the link to your clipboard. Share it only with your intended opponent. Opening the link may join the room immediately.</p></div>
 </section>
 
 <section id="retention">
 <div lang="ru"><h2>Когда удаляется запись комнаты</h2>
-<p>В опубликованной версии сервер хранит в базе D1 данные комнаты, последнее состояние боя и последние команды. Получив корректный запрос выхода, сервер удаляет запись. При обрыве связи запрос может не дойти.</p>
-<p>Если создатель или подключившийся соперник не выходит на связь более 45 секунд, матч перестаёт синхронизироваться. Это время ожидания связи. Просроченные записи удаляются при серверной очистке, в том числе при создании комнаты. Если плановый запуск задержится или не состоится, запись может оставаться до следующей успешной очистки.</p>
-<p>Если вы запускаете собственный локальный сервер, он пересылает сообщения по WebSocket и хранит комнаты в памяти до закрытия соединения или остановки сервера. Владелец такого сервера самостоятельно управляет его журналами.</p></div>
+<p>Сервер хранит в базе D1 данные комнаты и последние сообщения для установки связи WebRTC. В старых версиях сервер может временно хранить последнее состояние боя и команды игрока. Получив корректный запрос выхода, сервер удаляет запись. При обрыве связи запрос может не дойти.</p>
+<p>Если создатель или подключившийся соперник не выходит на связь более 45 секунд, комната становится недоступной для переподключения. Это время ожидания связи. Просроченные записи удаляются при серверной очистке, в том числе при создании комнаты. Если плановый запуск задержится или не состоится, запись может оставаться до следующей успешной очистки.</p>
+<p>Если вы запускаете собственный локальный сервер, он пересылает сообщения по WebSocket и хранит комнаты в памяти до выхода участника, истечения 40 секунд после потери связи или остановки сервера. Владелец такого сервера самостоятельно управляет его журналами.</p></div>
 <div lang="en"><h2>When room records are removed</h2>
-<p>The hosted server stores room information, the latest battle state and the latest commands in a D1 database. It deletes the room when it receives a valid leave request. A lost connection can prevent that request from arriving.</p>
-<p>A match stops syncing if the host or a connected guest has not checked in for more than 45 seconds. This is a connection timeout, not a deletion deadline. Stale records are removed during server cleanup, including when a new room is created. If a scheduled cleanup is delayed or unavailable, records may remain until the next successful cleanup.</p>
-<p>If you run your own local server, it relays messages over WebSocket and keeps rooms in memory until a connection closes or the server stops. The server operator manages its logs.</p></div>
+<p>The hosted server stores room information and the latest WebRTC connection setup messages in a D1 database. In older versions, the server may temporarily store the latest match state and player commands. It deletes the room when it receives a valid leave request. A lost connection can prevent that request from arriving.</p>
+<p>The room becomes unavailable for reconnection if the host or a connected guest has not checked in for more than 45 seconds. This is a connection timeout, not a deletion deadline. Stale records are removed during server cleanup, including when a new room is created. If a scheduled cleanup is delayed or unavailable, records may remain until the next successful cleanup.</p>
+<p>If you run your own local server, it relays messages over WebSocket and keeps rooms in memory until a player leaves, 40 seconds pass after a disconnect, or the server stops. The server operator manages its logs.</p></div>
 </section>
 
 <section id="services">
@@ -165,4 +165,3 @@ window.addEventListener("hashchange",syncLanguageLinks);
 </script>
 </body>
 </html>
-
