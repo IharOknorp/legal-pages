@@ -1,1 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#131711">
+<title>Политика конфиденциальности — Линия огня</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--accent:#ff8569;--line:#434b3a}
+body{margin:0;background:#131711;color:#ecefe4;font:17px/1.65 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+main,header,footer{margin:auto;max-width:790px;padding-inline:clamp(18px,5vw,44px)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-block:26px;border-top:4px solid var(--accent);border-bottom:1px solid var(--line)}
+.brand{font-weight:900;text-transform:uppercase;letter-spacing:-.04em;font-size:21px}
+.brand b{color:var(--accent)}
+a{color:#c7e698;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav,footer,.date{font-size:14px;color:#c0c8b7}
+nav a,nav span{padding-block:9px}
+nav span{color:white;border-bottom:2px solid var(--accent)}
+h1,h2{line-height:1.16;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(1.65rem,5vw,2.7rem);margin:38px 0 12px;hyphens:auto}
+h2{font-size:clamp(1.25rem,3vw,1.48rem);margin:32px 0 10px}
+p{margin:0 0 14px}
+.lead{padding:18px 22px;background:#242c20;border-left:3px solid #c7e698;border-radius:0 10px 10px 0;margin:25px 0;color:#e5efda}
+ul{padding-left:22px}
+li{margin:8px 0}
+li::marker{color:var(--accent)}
+footer{margin-top:42px;border-top:1px solid var(--line);padding-block:24px 40px}
+@media print{body,.lead,nav span,a,footer,.date,.brand b{color:black;background:white}header,footer{display:none}h2{break-after:avoid}}
+
+html[lang=ru] [lang=en],html[lang=en] [lang=ru]{display:none}
+.switch{display:flex;gap:4px;padding:4px;background:#232c20;border-radius:12px}
+.switch a{font-size:15px;font-weight:700;display:grid;place-items:center;min-width:48px;min-height:44px;text-decoration:none}
+.switch a[aria-current]{background:#d1e5ab;color:#142010;border-radius:9px}
+header{padding-block:14px}
+header nav{width:100%;justify-content:flex-start;column-gap:20px;row-gap:0}
+header>div[lang]{width:100%}
+section{scroll-margin:18px}
+section:target{border-top:3px solid var(--accent)}
+section:target h2{margin-top:16px}
+.jump-lang{display:none}
+section:target .jump-lang{display:block;float:right;font-size:14px;margin:0 0 4px 12px}
+.jump-lang a{display:inline-block;padding:15px 0}
+section:target h3{clear:both}
+.request{display:inline-block;background:#d1e5ab;color:#15200f;padding:12px 18px;font-weight:700;border-radius:9px;text-decoration:none;margin-bottom:12px}
+h3{margin:18px 0 8px;font-size:1.04em}
+@media print{footer,header,.request{display:none}}
+</style>
+<script>
+const lang = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "ru";
+document.documentElement.lang = lang;
+</script>
+</head>
+<body>
+<header id="top">
+  <div class="brand">Линия <b>огня</b></div>
+  <div class="switch" aria-label="Язык / Language"><a href="?lang=ru" hreflang="ru">RU</a><a href="?lang=en" hreflang="en">EN</a></div>
+<div lang="ru"><nav aria-label="Документы"><span aria-current="page">Конфиденциальность</span><a href="terms.html?lang=ru">Условия</a><a href="#delete-data">Удаление данных</a></nav></div>
+<div lang="en"><nav aria-label="Documents"><span aria-current="page">Privacy</span><a href="terms.html?lang=en">Terms</a><a href="#delete-data">Delete data</a></nav></div></header>
+<main>
+<div lang="ru"><h1>Политика конфиденциальности</h1><p class="date">Редакция от 27 декабря 2026 года</p><p class="lead">В «Линии огня» можно играть без регистрации. Прогресс хранится на устройстве. В сетевом бою игра обменивается данными с соперником через сервер.</p></div>
+<div lang="en"><h1>Privacy Policy</h1><p class="date">Revised December 27, 2026</p><p class="lead">Line of Fire requires no registration. Your progress stays on your device. In online play the game exchanges match data with your opponent through a server.</p></div>
+<section id="controller">
+<div lang="ru"><h2>Кто отвечает за данные</h2>
+<p>Разработчик и оператор данных игры «Линия огня» — Ihar Pronka. По вопросам конфиденциальности пишите на <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>. Политика относится к веб-версии и приложениям для iOS, iPadOS и Android.</p></div>
+<div lang="en"><h2>Who handles your data</h2>
+<p>Ihar Pronka develops Line of Fire (Линия огня) and is the data controller. Contact <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a> with privacy questions. This policy covers the web game and the iOS, iPadOS and Android apps.</p></div>
+</section>
+
+<section id="storage">
+<div lang="ru"><h2>Что хранится на устройстве</h2>
+<p>Игра использует локальное хранилище браузера или встроенного веб-компонента приложения для следующих данных.</p>
+<ul>
+<li>Выбранная техника, параметры матчей, графика и расположение кнопок.</li>
+<li>Пройденные миссии, опыт, история боёв и статистика техники.</li>
+<li>Контрольная точка одиночного боя или кампании, необходимая для продолжения игры.</li>
+</ul>
+<p>Эти записи сохраняются между запусками до замены или удаления. Автоматической синхронизации карьеры между устройствами нет. В мобильном приложении одиночный бой можно запустить без интернета.</p>
+<p>В текущей версии нет встроенных рекламных и аналитических SDK. Для игры не требуется доступ к контактам, камере, микрофону или точному местоположению.</p></div>
+<div lang="en"><h2>Data stored on your device</h2>
+<p>The game uses local storage in your browser or the app’s built-in web view to keep:</p>
+<ul><li>Your vehicle selection, match options, graphics settings and control layout.</li><li>Campaign progress, experience, battle history and vehicle statistics.</li><li>A checkpoint for resuming a solo battle or campaign mission.</li></ul>
+<p>These records remain between sessions until replaced or deleted. Career progress does not sync automatically between devices. The mobile apps can run solo battles offline.</p>
+<p>This version includes no advertising or analytics SDKs. Playing does not require access to your contacts, camera, microphone or precise location.</p></div>
+</section>
+
+<section id="pvp">
+<div lang="ru"><h2>Как работает PvP</h2>
+<p>При создании комнаты или открытии действующего приглашения клиент подключается к игровому серверу. Сервер использует код комнаты, идентификаторы сеансов и отметки последней активности, чтобы связать двух участников.</p>
+<p>Устройство создателя комнаты рассчитывает бой и отправляет состояние карты, позиции техники, боезапас, события, счёт и результат. Устройство гостя отправляет команды движения, наведения, стрельбы, выбора техники, улучшений и расходников. Сервер передаёт игровые данные второму участнику. Эти сведения нужны для синхронизации матча.</p>
+<p>Ссылка-приглашение содержит код комнаты и может содержать карту. По кнопке копирования игра записывает ссылку в буфер обмена. Передавайте её только предполагаемому сопернику. Открытие ссылки может сразу подключить получателя к комнате.</p></div>
+<div lang="en"><h2>How PvP works</h2>
+<p>Creating a room or opening a valid invitation connects your client to the game server. The server uses a room code, session identifiers and last activity times to connect two players.</p>
+<p>The host device simulates the match and sends map state, vehicle positions, ammunition, events, scores and results. The guest sends movement, aiming, firing, vehicle selection, upgrade and consumable commands. The server relays game data to the other player to keep the battle in sync.</p>
+<p>An invitation link contains the room code and may include the selected map. Tapping Copy writes the link to your clipboard. Share it only with your intended opponent. Opening the link may join the room immediately.</p></div>
+</section>
+
+<section id="retention">
+<div lang="ru"><h2>Когда удаляется запись комнаты</h2>
+<p>В опубликованной версии сервер хранит в базе D1 данные комнаты, последнее состояние боя и последние команды. Получив корректный запрос выхода, сервер удаляет запись. При обрыве связи запрос может не дойти.</p>
+<p>Если создатель или подключившийся соперник не выходит на связь более 45 секунд, матч перестаёт синхронизироваться. Это время ожидания связи. Просроченные записи удаляются при серверной очистке, в том числе при создании комнаты. Если плановый запуск задержится или не состоится, запись может оставаться до следующей успешной очистки.</p>
+<p>Если вы запускаете собственный локальный сервер, он пересылает сообщения по WebSocket и хранит комнаты в памяти до закрытия соединения или остановки сервера. Владелец такого сервера самостоятельно управляет его журналами.</p></div>
+<div lang="en"><h2>When room records are removed</h2>
+<p>The hosted server stores room information, the latest battle state and the latest commands in a D1 database. It deletes the room when it receives a valid leave request. A lost connection can prevent that request from arriving.</p>
+<p>A match stops syncing if the host or a connected guest has not checked in for more than 45 seconds. This is a connection timeout, not a deletion deadline. Stale records are removed during server cleanup, including when a new room is created. If a scheduled cleanup is delayed or unavailable, records may remain until the next successful cleanup.</p>
+<p>If you run your own local server, it relays messages over WebSocket and keeps rooms in memory until a connection closes or the server stops. The server operator manages its logs.</p></div>
+</section>
+
+<section id="services">
+<div lang="ru"><h2>Сетевые сервисы и внешние страницы</h2>
+<p>При загрузке веб-версии и сетевой игре запросы проходят через инфраструктуру размещения игры на домене chatgpt.site и сервер комнат. Для доставки запросов и защиты сервиса поставщики инфраструктуры могут обрабатывать IP-адрес, время подключения, адрес запроса и технические заголовки. Сроки хранения технических журналов зависят от поставщика. Таймер комнаты к ним не относится.</p>
+<p>Документы открываются в браузере на GitHub Pages. При посещении этих страниц GitHub регистрирует IP-адрес в целях безопасности. Подробнее об этом в <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">политике GitHub</a>. Игра не продаёт игровые данные и не использует их для таргетированной рекламы.</p></div>
+<div lang="en"><h2>Network services and external pages</h2>
+<p>Loading the web game and playing online involve hosting infrastructure on chatgpt.site and the room server. Providers may process IP addresses, request times, URLs and technical headers to deliver requests and protect their services. Log retention depends on the provider. The room timeout does not apply to those logs.</p>
+<p>The documents open in a browser on GitHub Pages. GitHub logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The game does not sell gameplay data or use it for targeted advertising.</p></div>
+</section>
+
+<section id="delete-data">
+<div lang="ru"><p class="jump-lang"><a href="?lang=en#delete-data" hreflang="en">English</a></p><h2>Как удалить данные</h2>
+<h3>На устройстве</h3>
+<p>Откройте <strong>Настройки → Конфиденциальность и данные → Удалить данные на устройстве</strong>. Подтвердите удаление. В старых версиях кнопка называется «Очистить сохранения».</p>
+<p>Текущий бой завершится. Прогресс, статистика и сохранение удалятся, настройки сбросятся. Это действие нельзя отменить. Повторите его отдельно на каждом устройстве и в каждом профиле браузера. Вы также можете очистить данные сайта через браузер.</p>
+<h3>Запрос разработчику</h3>
+<p>Напишите Ihar Pronka на <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>. Укажите, какие данные вы хотите удалить, платформу и, если речь о PvP, примерное время матча с часовым поясом. Не присылайте пароль, код сеанса или ссылку на комнату.</p>
+<a class="request" href="mailto:oknorpcorp@gmail.com?subject=%D0%9B%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%BE%D0%B3%D0%BD%D1%8F%20%E2%80%94%20%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%BD%D0%B0%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85&amp;body=%D0%9F%D1%80%D0%BE%D1%88%D1%83%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C%20%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%B8%D0%B3%D1%80%D1%8B%20%C2%AB%D0%9B%D0%B8%D0%BD%D0%B8%D1%8F%20%D0%BE%D0%B3%D0%BD%D1%8F%C2%BB%3A%20%E2%80%A6%0A%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0%3A%20%E2%80%A6%0A%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F%20%D1%81%20%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D1%8B%D0%BC%20%D0%BF%D0%BE%D1%8F%D1%81%D0%BE%D0%BC%3A%20%E2%80%A6">Подготовить письмо</a>
+<p>Кнопка откроет черновик в почтовом приложении. Проверьте и отправьте письмо сами. Если приложение не открылось, воспользуйтесь адресом выше. Регистрация не нужна.</p>
+<p>Разработчик не может удалённо стереть локальный прогресс. Для закрытия комнаты нажмите «Выйти из комнаты». При рассмотрении обращения мы можем попросить уточнения, чтобы найти запись. Данные, которые необходимо хранить по закону, могут быть сохранены. Локальный сброс не удаляет копии приглашений у других людей и журналы внешних сервисов.</p></div>
+<div lang="en"><p class="jump-lang"><a href="?lang=ru#delete-data" hreflang="ru">Русский</a></p><h2>How to delete your data</h2>
+<h3>On your device</h3>
+<p>Open <strong>Settings → Privacy and data → Delete data on this device</strong> and confirm. In the Russian interface, select «Настройки → Конфиденциальность и данные → Удалить данные на устройстве». Older versions call this “Clear saves”.</p>
+<p>This ends the current battle, deletes progress, statistics and the saved game, and resets settings. This cannot be undone. Repeat on each device and browser profile. You can also clear site data in your browser.</p>
+<h3>Request deletion from the developer</h3>
+<p>Email Ihar Pronka at <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>. Specify the data you want deleted, your platform and, for PvP, the approximate match time and time zone. Do not send passwords, session identifiers or invitation links.</p>
+<a class="request" href="mailto:oknorpcorp@gmail.com?subject=Line%20of%20Fire%20%E2%80%94%20data%20deletion%20request&amp;body=Please%20delete%20the%20following%20data%20related%20to%20Line%20of%20Fire%3A%20%E2%80%A6%0APlatform%3A%20%E2%80%A6%0AApproximate%20date%20and%20time%20%28including%20time%20zone%29%3A%20%E2%80%A6">Prepare email request</a>
+<p>The button opens a draft in your email app. Review and send it yourself. If the app does not open, use the address above. No registration is required.</p>
+<p>The developer cannot remotely erase local progress. Select “Leave room” to close a PvP room. We may ask for details to locate records. We may retain data that the law requires us to keep. A local reset cannot remove copies of invitations held by others or external service logs.</p></div>
+</section>
+
+<section id="rights">
+<div lang="ru"><h2>Обращения и ваши права</h2>
+<p>Если вы пишете разработчику, для ответа используются ваш адрес электронной почты и содержание письма. Переписка хранится столько, сколько нужно для рассмотрения вопроса и выполнения применимых правовых обязанностей. Не отправляйте пароли или действующие ссылки на комнаты.</p>
+<p>В зависимости от применимого законодательства вы можете запросить доступ к данным, исправление, удаление, ограничение обработки или перенос данных, возразить против обработки и обратиться в надзорный орган. Для запроса напишите на <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>. Разработчик не имеет удалённого доступа к локальным сохранениям.</p>
+<p>Если вы родитель или опекун и считаете, что ребёнок передал личные данные, напишите по этому же адресу. Изменения политики будут опубликованы на этой странице с новой датой редакции.</p></div>
+<div lang="en"><h2>Contact and your rights</h2>
+<p>If you contact the developer, your email address and message are used to reply. Correspondence is kept as long as needed to handle your inquiry and meet applicable legal obligations. Do not send passwords or active room links.</p>
+<p>Depending on applicable law, you may request access, correction, erasure, restriction or portability, object to processing or contact a supervisory authority. Send requests to <a href="mailto:oknorpcorp@gmail.com">oknorpcorp@gmail.com</a>. The developer has no remote access to local saves.</p>
+<p>If you are a parent or guardian and believe a child has shared personal information, please contact the same address. Updates to this policy will appear here with a revised date.</p></div>
+</section>
+</main>
+<footer><span>Линия огня · Ihar Pronka</span><a href="#top"><span lang="ru">Наверх ↑</span><span lang="en">Back to top ↑</span></a></footer>
+<script>
+document.title = document.querySelector('main [lang="'+lang+'"] h1').textContent + (lang === "ru" ? " — Линия огня" : " — Line of Fire");
+function syncLanguageLinks() {
+  for (const link of document.querySelectorAll(".switch a")) {
+    link.hash = location.hash;
+    if (link.hreflang === lang) link.setAttribute("aria-current","true");
+    else link.removeAttribute("aria-current");
+  }
+}
+syncLanguageLinks();
+window.addEventListener("hashchange",syncLanguageLinks);
+</script>
+</body>
+</html>
 
